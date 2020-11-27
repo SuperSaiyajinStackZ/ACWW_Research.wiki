@@ -1,21 +1,11 @@
 Welcome to the ACWW_Research wiki!
 
-Here you are able to look into some Animal Crossing: Wild World Savefile Researches. This does include:
+Please use the sidebar, to find things you are interested in!
 
-* [Character Encoding Table](https://github.com/SuperSaiyajinStackZ/ACWW_Research/wiki/Character-Encoding)
+* Structures: Structures to the Savefile, such as Players, Villagers, Letters and so on.
 
-* [Letter Structure](https://github.com/SuperSaiyajinStackZ/ACWW_Research/wiki/Letter-Structure)
+* Other: From Character Encoding Table.. up to tools!
 
-* [Letter Storage Structure](https://github.com/SuperSaiyajinStackZ/ACWW_Research/wiki/Letter-Storage-Structure)
+If you notice any mistakes, please let me know on an issue on this repo! You can also join the Universal-Team's Discord server (That's where i am more active than on GitHub) [here](https://universal-team.net/discord).
 
-* [Main Structure](https://github.com/SuperSaiyajinStackZ/ACWW_Research/wiki/Main-Structure)
-
-* [Offsets and Sizes](https://github.com/SuperSaiyajinStackZ/ACWW_Research/wiki/Offset_Sizes)
-
-* [Pattern Structure](https://github.com/SuperSaiyajinStackZ/ACWW_Research/wiki/Pattern-Structure)
-
-* [Player Structure](https://github.com/SuperSaiyajinStackZ/ACWW_Research/wiki/Player-Structure)
-
-* [Villager Structure](https://github.com/SuperSaiyajinStackZ/ACWW_Research/wiki/Villager-Structure)
-
-There are also some tools which i created while doing the Save Researches, which you can find [here](https://github.com/SuperSaiyajinStackZ/ACWW_Research/tree/master/tools). This does include a Checksum Updater for example, to ensure your checksum is correct and more!
+Thank you for your interest into the research progress! Have fun and have a nice day. :)
