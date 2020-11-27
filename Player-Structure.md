@@ -1,13 +1,15 @@
 Here you'll find the structure of the Player part from AC:WW.
 
-NOTE: EUR, USA and JPN have a special encoding, which i marked with the Datatype WWChar. For more about it, look at the Character Encoding part.
+### NOTE 1:
+EUR, USA and JPN have a special character encoding, which i marked with the Datatype `WWChar`. For more about it, look at the Character Encoding part [here](https://github.com/SuperSaiyajinStackZ/ACWW_Research/wiki/Character-Encoding).
 
+## Structures
 <details>
  <summary>EUR_USA Player Struct</summary>
 
-| Offset          | Datatype       | Size     | What                    |
+| Offset          | Datatype       | Size     | Content                 |
 | --------------- | -------------- | -------- | ----------------------- |
-| 0x0 - 0x228B    |                | 0x228C	  | Player size             |
+| 0x0 - 0x228B    |                | 0x228C   | Player size             |
 |                 |                |          |                         |
 | 0x0 - 0x227     | Pattern_Struct | 0x228    | Pattern 1               |
 | 0x228 - 0x44F   | Pattern_Struct | 0x228    | Pattern 2               |
@@ -49,14 +51,31 @@ NOTE: EUR, USA and JPN have a special encoding, which i marked with the Datatype
 | 0x1B3C - 0x1B3D | uint16_t       | 0x2      | Pocket Item 14          |
 | 0x1B3E - 0x1B3F | uint16_t       | 0x2      | Pocket Item 15          |
 | 0x1B40 - 0x1B43 | uint32_t       | 0x4      | Wallet Amount           |
+| 0x1B44 - 0x1C6B | uint8_t        | 0x128    | Unknown 4               |
+| 0x1C6C - 0x1D5F | Letter_Struct  | 0xF4     | Future Letter           |
+| 0x1D60 - 0x1D62 | uint8_t        | 0x3      | Future Letter D, M, Y   |
+| 0x1D63 - 0x21E3 | uint8_t        | 0x481    | Unknown 5               |
+| 0x21E4 - 0x21E7 | uint32_t       | 0x4      | Bank Amount             |
+| 0x21E8 - 0x2224 | uint8_t        | 0x3D     | Unknown 6               |
+| 0x2225 - 0x2225 | uint8_t        | 0x1      | Acorn Festival Acorns   |
+| 0x2226 - 0x223B | uint8_t        | 0x16     | Unknown 7               |
+| 0x223C - 0x223C | uint8_t        | 0x1      | See [Face_Hairstyle](#face_hairstyle) |
+| 0x223D - 0x223D | uint8_t        | 0x1      | See [Tan_HairColor](#tan_haircolor) |
+| 0x223E - 0x2275 | uint8_t        | 0x38     | Unknown 8               |
+| 0x2276 - 0x2277 | uint16_t       | 0x2      | Town ID                 |
+| 0x2278 - 0x227F | WWChar         | 0x8      | Town Name               |
+| 0x2280 - 0x2281 | uint16_t       | 0x2      | Player ID               |
+| 0x2282 - 0x2289 | WWChar         | 0x8      | Player Name             |
+| 0x228A - 0x228A | uint8_t        | 0x1      | Gender                  |
+| 0x228B - 0x228B | uint8_t        | 0x1      | Unknown 9               |
 </Details>
 
 <details>
  <summary>JPN Player Struct</summary>
 
-| Offset          | Datatype       | Size     | What                    |
+| Offset          | Datatype       | Size     | Content                 |
 | --------------- | -------------- | -------- | ----------------------- |
-| 0x0 - 0x1D0F    |                | 0x1D10	  | Player size             |
+| 0x0 - 0x1D0F    |                | 0x1D10   | Player size             |
 |                 |                |          |                         |
 | 0x0 - 0x21F     | Pattern_Struct | 0x220    | Pattern 1               |
 | 0x220 - 0x43F   | Pattern_Struct | 0x220    | Pattern 2               |
@@ -98,14 +117,30 @@ NOTE: EUR, USA and JPN have a special encoding, which i marked with the Datatype
 | 0x16C0 - 0x16C1 | uint16_t       | 0x2      | Pocket Item 14          |
 | 0x16C2 - 0x16C3 | uint16_t       | 0x2      | Pocket Item 15          |
 | 0x16C4 - 0x16C7 | uint32_t       | 0x4      | Wallet Amount           |
+| 0x16C8 - 0x1C6F | uint8_t        | 0x5A8    | Unknown 4               |
+| 0x1C70 - 0x1C73 | uint32_t       | 0x4      | Bank Amount             |
+| 0x1C74 - 0x1C9D | uint8_t        | 0x2A     | Unknown 5               |
+| 0x1C9E - 0x1C9E | uint8_t        | 0x1      | Attic Bed               |
+| 0x1C9F - 0x1CB0 | uint8_t        | 0x12     | Unknown 5               |
+| 0x1CB1 - 0x1CB1 | uint8_t        | 0x1      | Acorn Festival Acorns   |
+| 0x1CB2 - 0x1CC5 | uint8_t        | 0x14     | Unknown 6               |
+| 0x1CC6 - 0x1CC6 | uint8_t        | 0x1      | See [Face_Hairstyle](#face_hairstyle) |
+| 0x1CC7 - 0x1CC7 | uint8_t        | 0x1      | See [Tan_HairColor](#tan_haircolor) |
+| 0x1CC8 - 0x1CFB | uint8_t        | 0x36     | Unknown 7               |
+| 0x1CFC - 0x1CFD | uint16_t       | 0x2      | Town ID                 |
+| 0x1CFE - 0x1D03 | WWChar         | 0x6      | Town Name               |
+| 0x1D04 - 0x1D05 | uint16_t       | 0x2      | Player ID               |
+| 0x1D06 - 0x1D0B | WWChar         | 0x6      | Player Name             |
+| 0x1D0C - 0x1D0C | uint8_t        | 0x1      | Gender                  |
+| 0x1D0D - 0x1D0F | uint8_t        | 0x3      | Unknown 8               |
 </Details>
 
 <details>
  <summary>KOR Player Struct</summary>
 
-| Offset          | Datatype       | Size     | What                    |
+| Offset          | Datatype       | Size     | Content                 |
 | --------------- | -------------- | -------- | ----------------------- |
-| 0x0 - 0x249B    |                | 0x249C	  | Player size             |
+| 0x0 - 0x249B    |                | 0x249C   | Player size             |
 |                 |                |          |                         |
 | 0x0 - 0x233     | Pattern_Struct | 0x234    | Pattern 1               |
 | 0x234 - 0x467   | Pattern_Struct | 0x234    | Pattern 2               |
@@ -132,19 +167,45 @@ NOTE: EUR, USA and JPN have a special encoding, which i marked with the Datatype
 | 0x1BF0 - 0x1BF0 | uint8_t        | 0x1      | Default Introname Index |
 | 0x1BF1 - 0x1BF1 | uint8_t        | 0x1      | Unknown 3               |
 | 0x1BF2 - 0x1BF3 | uint16_t       | 0x2      | Pocket Item 1           |
-| 0x1BF4 - 0x1BF5 | uint16_t       | 0x2      | Pocket Item 1           |
-| 0x1BF6 - 0x1BF7 | uint16_t       | 0x2      | Pocket Item 1           |
-| 0x1BF8 - 0x1BF9 | uint16_t       | 0x2      | Pocket Item 1           |
-| 0x1BFA - 0x1BFB | uint16_t       | 0x2      | Pocket Item 1           |
-| 0x1BFC - 0x1BFD | uint16_t       | 0x2      | Pocket Item 1           |
-| 0x1BFE - 0x1BFF | uint16_t       | 0x2      | Pocket Item 1           |
-| 0x1C00 - 0x1C01 | uint16_t       | 0x2      | Pocket Item 1           |
-| 0x1C02 - 0x1C03 | uint16_t       | 0x2      | Pocket Item 1           |
-| 0x1C04 - 0x1C05 | uint16_t       | 0x2      | Pocket Item 1           |
-| 0x1C06 - 0x1C07 | uint16_t       | 0x2      | Pocket Item 1           |
-| 0x1C08 - 0x1C09 | uint16_t       | 0x2      | Pocket Item 1           |
-| 0x1C0A - 0x1C0B | uint16_t       | 0x2      | Pocket Item 1           |
-| 0x1C0C - 0x1C0D | uint16_t       | 0x2      | Pocket Item 1           |
-| 0x1C0E - 0x1C0F | uint16_t       | 0x2      | Pocket Item 1           |
+| 0x1BF4 - 0x1BF5 | uint16_t       | 0x2      | Pocket Item 2           |
+| 0x1BF6 - 0x1BF7 | uint16_t       | 0x2      | Pocket Item 3           |
+| 0x1BF8 - 0x1BF9 | uint16_t       | 0x2      | Pocket Item 4           |
+| 0x1BFA - 0x1BFB | uint16_t       | 0x2      | Pocket Item 5           |
+| 0x1BFC - 0x1BFD | uint16_t       | 0x2      | Pocket Item 6           |
+| 0x1BFE - 0x1BFF | uint16_t       | 0x2      | Pocket Item 7           |
+| 0x1C00 - 0x1C01 | uint16_t       | 0x2      | Pocket Item 8           |
+| 0x1C02 - 0x1C03 | uint16_t       | 0x2      | Pocket Item 9           |
+| 0x1C04 - 0x1C05 | uint16_t       | 0x2      | Pocket Item 10          |
+| 0x1C06 - 0x1C07 | uint16_t       | 0x2      | Pocket Item 11          |
+| 0x1C08 - 0x1C09 | uint16_t       | 0x2      | Pocket Item 12          |
+| 0x1C0A - 0x1C0B | uint16_t       | 0x2      | Pocket Item 13          |
+| 0x1C0C - 0x1C0D | uint16_t       | 0x2      | Pocket Item 14          |
+| 0x1C0E - 0x1C0F | uint16_t       | 0x2      | Pocket Item 15          |
 | 0x1C10 - 0x1C13 | uint32_t       | 0x4      | Wallet Amount           |
+| 0x1C14 - 0x24DF | uint8_t        | 0x7CC    | Unknown 4               |
+| 0x23E0 - 0x23E3 | uint32_t       | 0x4      | Bank Amount             |
+| 0x23E4 - 0x2420 | uint8_t        | 0x3D     | Unknown 5               |
+| 0x2421 - 0x2421 | uint8_t        | 0x1      | Acorn Festival Acorns   |
+| 0x2422 - 0x243B | uint8_t        | 0x1A     | Unknown 6               |
+| 0x243C - 0x243C | uint8_t        | 0x1      | See [Face_Hairstyle](#face_hairstyle) |
+| 0x243D - 0x243D | uint8_t        | 0x1      | See [Tan_HairColor](#tan_haircolor) |
+| 0x243E - 0x247D | uint8_t        | 0x40     | Unknown 7               |
+| 0x247E - 0x247F | uint16_t       | 0x2      | Town ID                 |
+| 0x2480 - 0x248B | char16_t       | 0xC      | Town Name               |
+| 0x248C - 0x248D | uint16_t       | 0x2      | Player ID               |
+| 0x248E - 0x2499 | char16_t       | 0xC      | Player Name             |
+| 0x249A - 0x249A | uint8_t        | 0x1      | Gender                  |
+| 0x249B - 0x249B | uint8_t        | 0x1      | Unknown                 |
 </Details>
+
+### Face_Hairstyle
+| Bit Index | Content   |
+| --------- | --------- |
+| 0 - 3     | Facetype  |
+| 4 - 7     | Hairstyle |
+
+### Tan_Haircolor
+| Bit Index | Content   |
+| --------- | --------- |
+| 0 - 3     | Tan       |
+| 4 - 7     | Haircolor |
