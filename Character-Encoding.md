@@ -1,11 +1,14 @@
 Animal Crossing: Wild World uses a special Character Encoding on Europe, USA and Japanese version.
 
-NOTE: Korean uses UTF-16, or better more accurately -> UCS-2.
-
 It includes 256 Characters and is different between Japanese and EUR / USA.
 
+### NOTE 1:
+Korean uses UTF-16, or better more accurately -> UCS-2.
+
+### NOTE 2:
 If you are an Hex Fiend user, you can also use the Encoding-JSON from [here](https://github.com/SuperSaiyajinStackZ/ACWW_Research/tree/master/Encoding). This allows you, to display the characters directly in Hex Fiend!
 
+## Tables
 <details>
  <summary>Europe / USA Encoding Table</summary>
  
