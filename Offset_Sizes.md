@@ -1,8 +1,10 @@
-##### NOTE: This page is not complete. Researched stuff will follow from time to time, when i get around working on research.
+### NOTE 1:
+This page is not complete. Researched stuff will follow from time to time, when i get around working on research.
+
+### NOTE 2:
+Europe and USA are the same from the save structure, hence they are marked as `EUR_USA`.
 
 On this page, you can quickly see the Offsets + Sizes for each region compared!
-
-NOTE: Europe and USA are the same, hence they are marked as `EUR_USA`.
 
 | Category                 | EUR_USA | JPN     | KOR     |
 | ------------------------ | ------- | ------- | ------- |
@@ -13,4 +15,6 @@ NOTE: Europe and USA are the same, hence they are marked as `EUR_USA`.
 | Villagersize             |   0x700 |   0x5C0 |   0x7EC |
 | Patternsize              |   0x228 |   0x220 |   0x234 |
 | Lettersize               |    0xF4 |    0x8C |   0x100 |
-| Checksumoffset           | 0x15FDC | 0x12220 | 0x173F8 |
+| Main Checksumoffset      | 0x15FDC | 0x12220 | 0x173F8 |
+| LetterStorage Start      | 0x2E20C | 0x35BEC | 0x337FC |
+| LetterStorage Checksum   | 0x3FFFE | 0x3FFFE | 0x3FFFE |
