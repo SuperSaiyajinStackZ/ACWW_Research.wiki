@@ -1,0 +1,81 @@
+Here you'll find the structure of the Villager part from AC:WW.
+
+### NOTE 1:
+EUR, USA and JPN have a special character encoding, which i marked with the Datatype `WWChar`. For more about it, look at the Character Encoding part [here](https://github.com/SuperSaiyajinStackZ/ACWW_Research/wiki/Character-Encoding).
+
+## Structures
+<details>
+ <summary>EUR_USA Villager Struct</summary>
+
+| Offset          | Datatype       | Size     | Content                 |
+| --------------- | -------------- | -------- | ----------------------- |
+| 0x0 - 0x6FF     |                | 0x700    | Villager size           |
+|                 |                |          |                         |
+| 0x0 - 0x567     | uint8_t        | 0x568    | Unknown 1               |
+| 0x568 - 0x65B   | Letter_Struct  | 0xF4     | Letter                  |
+| 0x65C - 0x6AB   | uint8_t        | 0x50     | Unknown 2               |
+| 0x6AC - 0x6AD   | uint16_t       | 0x2      | Furniture 1             |
+| 0x6AE - 0x6AF   | uint16_t       | 0x2      | Furniture 2             |
+| 0x6B0 - 0x6B1   | uint16_t       | 0x2      | Furniture 3             |
+| 0x6B2 - 0x6B3   | uint16_t       | 0x2      | Furniture 4             |
+| 0x6B4 - 0x6B5   | uint16_t       | 0x2      | Furniture 5             |
+| 0x6B6 - 0x6B7   | uint16_t       | 0x2      | Furniture 6             |
+| 0x6B8 - 0x6B9   | uint16_t       | 0x2      | Furniture 7             |
+| 0x6BA - 0x6BB   | uint16_t       | 0x2      | Furniture 8             |
+| 0x6BC - 0x6BD   | uint16_t       | 0x2      | Furniture 9             |
+| 0x6BE - 0x6BF   | uint16_t       | 0x2      | Furniture 10            |
+| 0x6C0 - 0x6C9   | uint8_t        | 0xA      | Unknown 3               |
+| 0x6CA - 0x6CA   | uint8_t        | 0x1      | Personality             |
+| 0x6CB - 0x6CB   | uint8_t        | 0x1      | ID / Species            |
+| 0x6CC - 0x6EB   | uint8_t        | 0x20     | Unknown 4               |
+| 0x6EC - 0x6ED   | uint16_t       | 0x2      | Shirt                   |
+| 0x6EE - 0x6EE   | uint8_t        | 0x1      | Wallpaper               |
+| 0x6EF - 0x6EF   | uint8_t        | 0x1      | Carpet                  |
+| 0x6F0 - 0x6F3   | uint8_t        | 0x4      | Unknown 5               |
+| 0x6F4 - 0x6F4   | uint8_t        | 0x1      | Umbrella                |
+| 0x6F5 - 0x6FF   | uint8_t        | 0xA      | Unknown 6               |
+</details>
+
+<details>
+ <summary>JPN Villager Struct</summary>
+
+| Offset          | Datatype       | Size     | Content                 |
+| --------------- | -------------- | -------- | ----------------------- |
+| 0x0 - 0x5BF     |                | 0x5C0    | Villager size           |
+|                 |                |          |                         |
+| 0x0 - 0x49F     | uint8_t        | 0x4A0    | Unknown 1               |
+| 0x4A0 - 0x52B   | Letter_Struct  | 0x8C     | Letter                  |
+| 0x52C - 0x543   | uint8_t        | 0x18     | Unknown 2               |
+| 0x544 - 0x544   | uint8_t        | 0x1      | Umbrella                |
+| 0x545 - 0x577   | uint8_t        | 0x33     | Unknown 3               |
+| 0x578 - 0x579   | uint16_t       | 0x2      | Furniture 1             |
+| 0x57A - 0x57B   | uint16_t       | 0x2      | Furniture 2             |
+| 0x57C - 0x57D   | uint16_t       | 0x2      | Furniture 3             |
+| 0x57E - 0x57F   | uint16_t       | 0x2      | Furniture 4             |
+| 0x580 - 0x581   | uint16_t       | 0x2      | Furniture 5             |
+| 0x582 - 0x583   | uint16_t       | 0x2      | Furniture 6             |
+| 0x584 - 0x585   | uint16_t       | 0x2      | Furniture 7             |
+| 0x586 - 0x587   | uint16_t       | 0x2      | Furniture 8             |
+| 0x588 - 0x589   | uint16_t       | 0x2      | Furniture 9             |
+| 0x58A - 0x58B   | uint16_t       | 0x2      | Furniture 10            |
+| 0x58C - 0x593   | uint8_t        | 0x8      | Unknown 4               |
+| 0x594 - 0x594   | uint8_t        | 0x1      | Personality             |
+| 0x595 - 0x595   | uint8_t        | 0x1      | ID / Species            |
+| 0x596 - 0x5AD   | uint8_t        | 0x18     | Unknown 5               |
+| 0x5AE - 0x5AF   | uint16_t       | 0x2      | Shirt                   |
+| 0x5B0 - 0x5B0   | uint8_t        | 0x1      | Wallpaper               |
+| 0x5B1 - 0x5B1   | uint8_t        | 0x1      | Carpet                  |
+| 0x5B2 - 0x5BF   | uint8_t        | 0xE      | Unknown 6               |
+</details>
+
+<details>
+ <summary>KOR Villager Struct</summary>
+
+| Offset          | Datatype       | Size     | Content                 |
+| --------------- | -------------- | -------- | ----------------------- |
+| 0x0 - 0x7EB     |                | 0x7EC    | Villager size           |
+|                 |                |          |                         |
+| 0x0 - 0x62B     | uint8_t        | 0x62C    | Unknown 1               |
+| 0x62C - 0x72B   | Letter_Struct  | 0x100    | Letter                  |
+| 0x72C - 0x7EB   | uint8_t        | 0xC0     | Unknown 2               |
+</details>
