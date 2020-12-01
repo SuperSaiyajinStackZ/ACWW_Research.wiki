@@ -201,11 +201,11 @@ EUR, USA and JPN have a special character encoding, which i marked with the Data
 ### Face_Hairstyle
 | Bit Index | Content   |
 | --------- | --------- |
-| 0 - 3     | Facetype  |
-| 4 - 7     | Hairstyle |
+| 0 - 3     | Hairstyle |
+| 4 - 7     | Facetype  |
 
 ### Tan_Haircolor
 | Bit Index | Content   |
 | --------- | --------- |
-| 0 - 3     | Tan       |
-| 4 - 7     | Haircolor |
+| 0 - 3     | Haircolor |
+| 4 - 7     | Tan       |
