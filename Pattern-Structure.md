@@ -67,5 +67,5 @@ EUR, USA and JPN have a special character encoding, which i marked with the Data
 ## DesignType_Palette
 | Bit Index | Content    |
 | --------- | ---------- |
-| 0 - 3     | DesignType |
-| 4 - 7     | Palette    |
+| 0 - 3     | Palette    |
+| 4 - 7     | DesignType |
