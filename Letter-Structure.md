@@ -24,15 +24,16 @@ If send to a villager, the first byte of the Receiver Player ID is the Receiver 
 | 0x1E - 0x25   | WWChar   | 0x8   | Town Name Sender     |
 | 0x26 - 0x27   | uint16_t | 0x2   | Player ID Sender     |
 | 0x28 - 0x2F   | WWChar   | 0x8   | Player Name Sender   |
-| 0x30 - 0x47   | WWChar   | 0x18  | Letter Intro Part    |
-| 0x48 - 0xC8   | WWChar   | 0x81  | Letter Body Part     |
-| 0xC9 - 0xEB   | WWChar   | 0x20  | Letter End Part      |
+| 0x30 - 0x33   | uint8_t  | 0x4   | Unknown 2            |
+| 0x34 - 0x4B   | WWChar   | 0x18  | Letter Intro Part    |
+| 0x4C - 0xCB   | WWChar   | 0x81  | Letter Body Part     |
+| 0xCC - 0xEB   | WWChar   | 0x20  | Letter End Part      |
 | 0xEC - 0xEC   | uint8_t  | 0x1   | Intro Name Index     |
 | 0xED - 0xED   | uint8_t  | 0x1   | Paper ID             |
 | 0xEE - 0xEE   | uint8_t  | 0x1   | Letter Flags         |
-| 0xEF - 0xEF   | uint8_t  | 0x1   | Unknown 2            |
+| 0xEF - 0xEF   | uint8_t  | 0x1   | Unknown 3            |
 | 0xF0 - 0xF1   | uint16_t | 0x2   | Attachment Item      |
-| 0xF2 - 0xF3   | uint8_t  | 0x2   | Unknown 3            |
+| 0xF2 - 0xF3   | uint8_t  | 0x2   | Unknown 4            |
 
 </details>
 
