@@ -7,11 +7,12 @@ EUR, USA and JPN have a special character encoding, which i marked with the Data
 <details>
  <summary>EUR_USA Villager Struct</summary>
 
-| Offset          | Datatype       | Size     | Content                 |
+| Offset          | Datatype       | Size     | What                    |
 | --------------- | -------------- | -------- | ----------------------- |
-| 0x0 - 0x6FF     |                | 0x700    | Villager size           |
+| 0x0 - 0x6FF     |                | 0x700 	  | Villager size           |
 |                 |                |          |                         |
-| 0x0 - 0x567     | uint8_t        | 0x568    | Unknown 1               |
+| 0x0 - 0x33F     | uint8_t        | 0x340    | Unknown 1               |
+| 0x340 - 0x567   | Pattern_Struct | 0x228    | Pattern                 |
 | 0x568 - 0x65B   | Letter_Struct  | 0xF4     | Letter                  |
 | 0x65C - 0x6AB   | uint8_t        | 0x50     | Unknown 2               |
 | 0x6AC - 0x6AD   | uint16_t       | 0x2      | Furniture 1             |
@@ -39,11 +40,12 @@ EUR, USA and JPN have a special character encoding, which i marked with the Data
 <details>
  <summary>JPN Villager Struct</summary>
 
-| Offset          | Datatype       | Size     | Content                 |
+| Offset          | Datatype       | Size     | What                    |
 | --------------- | -------------- | -------- | ----------------------- |
-| 0x0 - 0x5BF     |                | 0x5C0    | Villager size           |
+| 0x0 - 0x5BF     |                | 0x5C0 	  | Villager size           |
 |                 |                |          |                         |
-| 0x0 - 0x49F     | uint8_t        | 0x4A0    | Unknown 1               |
+| 0x0 - 0x27F     | uint8_t        | 0x280    | Unknown 1               |
+| 0x280 - 0x49F   | Pattern        | 0x220    | Pattern                 |
 | 0x4A0 - 0x52B   | Letter_Struct  | 0x8C     | Letter                  |
 | 0x52C - 0x543   | uint8_t        | 0x18     | Unknown 2               |
 | 0x544 - 0x544   | uint8_t        | 0x1      | Umbrella                |
@@ -71,11 +73,32 @@ EUR, USA and JPN have a special character encoding, which i marked with the Data
 <details>
  <summary>KOR Villager Struct</summary>
 
-| Offset          | Datatype       | Size     | Content                 |
+| Offset          | Datatype       | Size     | What                    |
 | --------------- | -------------- | -------- | ----------------------- |
-| 0x0 - 0x7EB     |                | 0x7EC    | Villager size           |
+| 0x0 - 0x7EB     |                | 0x7EC 	  | Villager size           |
 |                 |                |          |                         |
-| 0x0 - 0x62B     | uint8_t        | 0x62C    | Unknown 1               |
-| 0x62C - 0x72B   | Letter_Struct  | 0x100    | Letter                  |
-| 0x72C - 0x7EB   | uint8_t        | 0xC0     | Unknown 2               |
+| 0x0 - 0x3FF     | uint8_t        | 0x400    | Unknown 1               |
+| 0x400 - 0x633   | Pattern_Struct | 0x234    | Pattern                 |
+| 0x634 - 0x733   | Letter_Struct  | 0x100    | Letter                  |
+| 0x734 - 0x78B   | uint8_t        | 0x58     | Unknown 2               |
+| 0x78C - 0x78D   | uint16_t       | 0x2      | Furniture 1             |
+| 0x78E - 0x78F   | uint16_t       | 0x2      | Furniture 2             |
+| 0x790 - 0x791   | uint16_t       | 0x2      | Furniture 3             |
+| 0x792 - 0x793   | uint16_t       | 0x2      | Furniture 4             |
+| 0x794 - 0x795   | uint16_t       | 0x2      | Furniture 5             |
+| 0x796 - 0x797   | uint16_t       | 0x2      | Furniture 6             |
+| 0x798 - 0x799   | uint16_t       | 0x2      | Furniture 7             |
+| 0x79A - 0x79B   | uint16_t       | 0x2      | Furniture 8             |
+| 0x79C - 0x79D   | uint16_t       | 0x2      | Furniture 9             |
+| 0x79E - 0x79F   | uint16_t       | 0x2      | Furniture 10            |
+| 0x7A0 - 0x7AD   | uint8_t        | 0xE      | Unknown 3               |
+| 0x7AE - 0x7AE   | uint8_t        | 0x1      | Personality             |
+| 0x7AF - 0x7AF   | uint8_t        | 0x1      | ID / Species            |
+| 0x7B0 - 0x7D1   | uint8_t        | 0x22     | Unknown 4               |
+| 0x7D2 - 0x7D3   | uint16_t       | 0x2      | Shirt                   |
+| 0x7D4 - 0x7D4   | uint8_t        | 0x1      | Wallpaper               |
+| 0x7D5 - 0x7D5   | uint8_t        | 0x1      | Carpet                  |
+| 0x7D6 - 0x7D9   | uint8_t        | 0x4      | Unknown 5               |
+| 0x7DA - 0x7DA   | uint8_t        | 0x1      | Umbrella                |
+| 0x7DB - 0x7EB   | uint8_t        | 0x11     | Unknown 6               |
 </details>
